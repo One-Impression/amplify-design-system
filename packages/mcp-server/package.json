@@ -43,6 +43,11 @@
     "tsx": "^4.16.0",
     "typescript": "^5.4.0"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/One-Impression/amplify-design-system.git",
+    "directory": "packages/mcp-server"
+  },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
   }

@@ -40,6 +40,11 @@
     "palette.js",
     "palette.d.ts"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/One-Impression/amplify-design-system.git",
+    "directory": "packages/tokens-creator"
+  },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
   }

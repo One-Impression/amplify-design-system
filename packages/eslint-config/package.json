@@ -22,6 +22,11 @@
     "strict.js",
     "rules/"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/One-Impression/amplify-design-system.git",
+    "directory": "packages/eslint-config"
+  },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
   }
