@@ -21,6 +21,14 @@
   "devDependencies": {
     "style-dictionary": "^4.3.0"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/One-Impression/amplify-design-system.git",
+    "directory": "packages/tokens-oportunities"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "files": [
     "dist/",
     "tokens/"
