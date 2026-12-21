@@ -24,6 +24,11 @@
     "dist/",
     "tokens/"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/One-Impression/amplify-design-system.git",
+    "directory": "packages/tokens-atmosphere"
+  },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
   }

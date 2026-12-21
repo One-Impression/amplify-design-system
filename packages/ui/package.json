@@ -58,6 +58,11 @@
     "clsx": "^2.1.0",
     "tailwind-merge": "^2.3.0"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/One-Impression/amplify-design-system.git",
+    "directory": "packages/ui"
+  },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
   }
