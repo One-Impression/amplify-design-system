@@ -1,6 +1,6 @@
 {
   "name": "@one-impression/tokens-oportunities",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "description": "Oportunities design tokens — Studio direction (Geist + apricot period) for the creator-intent intelligence platform",
   "main": "dist/tokens.js",
