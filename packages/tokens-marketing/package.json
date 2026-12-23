@@ -1,6 +1,7 @@
 {
   "name": "@amplify/tokens-marketing",
   "version": "1.0.0",
+  "private": true,
   "type": "module",
   "description": "Amplify Design System — marketing tokens (expressive scale for landing, Step 0, pricing surfaces)",
   "main": "dist/index.css",
