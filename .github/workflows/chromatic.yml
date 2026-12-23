@@ -8,6 +8,10 @@ on:
       - 'packages/storybook/**'
       - 'packages/tokens-*/**'
 
+permissions:
+  contents: read
+  packages: read
+
 jobs:
   chromatic:
     name: Visual Regression
@@ -24,10 +28,14 @@ jobs:
         with:
           node-version: 20
           cache: npm
+          registry-url: https://npm.pkg.github.com
+          scope: '@one-impression'
 
       - name: Install dependencies
         run: npm ci
         working-directory: .
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build UI package
         run: npm run build:ui
